@@ -1,0 +1,13 @@
+# Set these paths in an untracked copy named config.yaml.
+# Relative paths here are resolved from the directory containing this file.
+cohort_data_root: ./data
+output_dir: ./outputs
+bootstrap_reps: 500
+seed: 260215
+
+# Expected inputs beneath cohort_data_root
+#   core/{hrs,elsa,share,charls,mhas,klosa}.parquet
+#   cohort_manifest.csv with a header of file_id,parquet_path,tag_path
+# Each file_id identifies a single original wide or auxiliary table.
+# Supply the skip-tag file for F12656. Other tag_path fields can be empty.
+# Relative paths in the catalogue start at cohort_data_root.
